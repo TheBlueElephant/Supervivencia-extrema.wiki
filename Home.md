@@ -1,1 +1,3 @@
-Welcome to the Supervivencia-extrema wiki!
+Supervivencia Extrema!
+
+Juego de aventura multijugador online.
