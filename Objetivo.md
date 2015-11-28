@@ -1,0 +1,1 @@
+El objetivo principal del juego es la supervivencia por encima de todo.
